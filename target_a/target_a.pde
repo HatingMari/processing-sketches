@@ -1,0 +1,12 @@
+size(200, 200);
+background(21, 111, 61);
+fill(255);
+stroke(4);
+strokeWeight(7);
+rect(40, 40, 120, 120);
+fill(0);
+circle(70, 70, 20);
+circle(130, 130, 20);
+circle(130, 70, 20);
+circle(70, 130, 20);
+circle(100, 100, 20);
