@@ -1,0 +1,13 @@
+size(200, 200);
+background(32, 154, 245);
+noFill();
+strokeWeight(9);
+stroke(255, 212, 44);
+circle(100, 40, 50);
+circle(40, 100, 50);
+circle(160, 100, 50);
+noStroke();
+fill(121, 90, 10);
+rect(0, 140, 200, 100);
+fill(7, 183, 8);
+rect(0, 140, 200, 20);
