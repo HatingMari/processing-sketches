@@ -34,7 +34,8 @@ ellipse(100, 300, 90, 90);
 fill(255);
 ellipse(125, 254, 15, 15);
 // My icon (bottom-right quarter)
-fill(255, 150, 255);
+fill(137, 81, 41);
 ellipse(250, 320, 70, 70);
 ellipse(352, 320, 70, 70);
 rect(250, 285, 100, 70);
+save("arcade_icons.png");
